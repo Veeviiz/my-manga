@@ -1,0 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap");
+@import "tailwindcss";
+
+/* ประกาศฟอนต์ใน @theme */
+@theme {
+  --font-display: "Black Han Sans", sans-serif;
+}
